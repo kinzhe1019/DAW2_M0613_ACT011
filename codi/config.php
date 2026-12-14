@@ -27,6 +27,19 @@ const MIN_CLAU   = 6;
 const FULL_ESTILS   = 'estils.css';
 const PAG_FORMULARI = 'registre.php';
 
+/*
+    ACTIVITAT 11 · Repas de l'examen
+
+    EXERCICI 5.3 · visites.php
+    - Aqui hi afegeixo l'hora d'aqui i el nom del fitxer on es desen les visites.
+*/
+
+// el php.ini del wamp te l'hora en UTC i sortiria una hora menys (ja em va passar a l'activitat 8)
+date_default_timezone_set('Europe/Madrid');
+
+// el fitxer de les visites. no cal crear-lo a ma, es crea sol la primera vegada
+const FITXER_VISITES = 'visites.csv';
+
 // no tanco el php al final a posta: si despres del tancament quedes un salt de linia
 // o un espai s'escriuria a la pantalla i trencaria les pagines que inclouen aquest fitxer.
 // (compte: l'etiqueta de tancar el php no es pot escriure ni dins d'un comentari amb //,
